@@ -1,0 +1,9 @@
+
+{
+  "name": "Elysian Portfolio",
+  "description": "A premium, classy student portfolio featuring an AI-powered personal assistant built with Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
